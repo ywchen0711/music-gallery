@@ -777,7 +777,7 @@ window.MUSIC = {
 "en":"Title screen"
 },
 "src":"/puppet-jianghu/assets/music/title.mp3",
-"dur":255.2,
+"dur":351.3,
 "orig":{
 "title":"掌中江湖",
 "artist":"PixelLab music generator, from a scene description written for the game",
@@ -815,7 +815,7 @@ window.MUSIC = {
 "game":"puppet-jianghu",
 "key":"village",
 "scene":"town",
-"mood":"calm",
+"mood":"sad",
 "name":{
 "zh":"戲棚村",
 "en":"The Stage Village"
@@ -825,7 +825,7 @@ window.MUSIC = {
 "en":"戲棚村, the puppet-stage village"
 },
 "src":"/puppet-jianghu/assets/music/village.mp3",
-"dur":207.7,
+"dur":278.6,
 "orig":{
 "title":"戲棚村",
 "artist":"PixelLab music generator, from a scene description written for the game",
@@ -839,7 +839,7 @@ window.MUSIC = {
 "game":"puppet-jianghu",
 "key":"town",
 "scene":"town",
-"mood":"cheerful",
+"mood":"calm",
 "name":{
 "zh":"渡口鎮",
 "en":"Ferry Town"
@@ -849,7 +849,7 @@ window.MUSIC = {
 "en":"渡口鎮, the river-crossing town"
 },
 "src":"/puppet-jianghu/assets/music/town.mp3",
-"dur":190.9,
+"dur":272.4,
 "orig":{
 "title":"渡口鎮",
 "artist":"PixelLab music generator, from a scene description written for the game",
@@ -887,7 +887,7 @@ window.MUSIC = {
 "game":"puppet-jianghu",
 "key":"kuangren",
 "scene":"field",
-"mood":"playful",
+"mood":"tense",
 "name":{
 "zh":"狂人台",
 "en":"The Madman's Stage"
@@ -897,7 +897,7 @@ window.MUSIC = {
 "en":"狂人台, 黑白郎君's stage"
 },
 "src":"/puppet-jianghu/assets/music/kuangren.mp3",
-"dur":171.4,
+"dur":287.8,
 "orig":{
 "title":"狂人台",
 "artist":"PixelLab music generator, from a scene description written for the game",
@@ -911,7 +911,7 @@ window.MUSIC = {
 "game":"puppet-jianghu",
 "key":"tianyu",
 "scene":"town",
-"mood":"heroic",
+"mood":"calm",
 "name":{
 "zh":"紅雲居",
 "en":"Red Cloud Hall"
@@ -921,7 +921,7 @@ window.MUSIC = {
 "en":"天宇山, the Red Cloud hall"
 },
 "src":"/puppet-jianghu/assets/music/tianyu.mp3",
-"dur":204.2,
+"dur":278.8,
 "orig":{
 "title":"紅雲居",
 "artist":"PixelLab music generator, from a scene description written for the game",
@@ -969,7 +969,7 @@ window.MUSIC = {
 "en":"魔域, the Ghost King's realm"
 },
 "src":"/puppet-jianghu/assets/music/moyu.mp3",
-"dur":220.5,
+"dur":305.3,
 "orig":{
 "title":"魔域",
 "artist":"PixelLab music generator, from a scene description written for the game",
@@ -993,7 +993,7 @@ window.MUSIC = {
 "en":"北武林, the Supreme Hall"
 },
 "src":"/puppet-jianghu/assets/music/beiwulin.mp3",
-"dur":198.9,
+"dur":277.1,
 "orig":{
 "title":"北武林",
 "artist":"PixelLab music generator, from a scene description written for the game",
@@ -1031,7 +1031,7 @@ window.MUSIC = {
 "game":"puppet-jianghu",
 "key":"world",
 "scene":"field",
-"mood":"heroic",
+"mood":"sad",
 "name":{
 "zh":"雙界行",
 "en":"Across the Twin Stages"
@@ -1041,7 +1041,7 @@ window.MUSIC = {
 "en":"The world map of the Twin Stages"
 },
 "src":"/puppet-jianghu/assets/music/world.mp3",
-"dur":214.6,
+"dur":285.3,
 "orig":{
 "title":"雙界行",
 "artist":"PixelLab music generator, from a scene description written for the game",
