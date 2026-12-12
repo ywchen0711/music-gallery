@@ -9,6 +9,27 @@ each track in the player.
 File-based tracks are played from the game's own published folder (they are not copied here). Songs marked
 "original" were composed in code for that game and rendered to audio/ by tools/render.mjs.
 
+## 掌中江湖・雙界戲緣 / Puppet Jianghu: Twin Stages
+
+Play: https://ywchen0711.github.io/puppet-jianghu/
+
+- **掌中江湖 / Puppets in the Palm**: "掌中江湖" by PixelLab music generator, from a scene description written for the game from *掌中江湖・雙界戲緣 Puppet Jianghu (score made with PixelLab)*, made for this game with PixelLab - https://github.com/ywchen0711/puppet-jianghu (`/puppet-jianghu/assets/music/title.mp3`)
+- **中秋夜 / Mid-Autumn Night**: "中秋夜" by PixelLab music generator, from a scene description written for the game from *掌中江湖・雙界戲緣 Puppet Jianghu (score made with PixelLab)*, made for this game with PixelLab - https://github.com/ywchen0711/puppet-jianghu (`/puppet-jianghu/assets/music/prologue.mp3`)
+- **戲棚村 / The Stage Village**: "戲棚村" by PixelLab music generator, from a scene description written for the game from *掌中江湖・雙界戲緣 Puppet Jianghu (score made with PixelLab)*, made for this game with PixelLab - https://github.com/ywchen0711/puppet-jianghu (`/puppet-jianghu/assets/music/village.mp3`)
+- **渡口鎮 / Ferry Town**: "渡口鎮" by PixelLab music generator, from a scene description written for the game from *掌中江湖・雙界戲緣 Puppet Jianghu (score made with PixelLab)*, made for this game with PixelLab - https://github.com/ywchen0711/puppet-jianghu (`/puppet-jianghu/assets/music/town.mp3`)
+- **琉璃仙境 / The Glass Fairyland**: "琉璃仙境" by PixelLab music generator, from a scene description written for the game from *掌中江湖・雙界戲緣 Puppet Jianghu (score made with PixelLab)*, made for this game with PixelLab - https://github.com/ywchen0711/puppet-jianghu (`/puppet-jianghu/assets/music/liuli.mp3`)
+- **狂人台 / The Madman's Stage**: "狂人台" by PixelLab music generator, from a scene description written for the game from *掌中江湖・雙界戲緣 Puppet Jianghu (score made with PixelLab)*, made for this game with PixelLab - https://github.com/ywchen0711/puppet-jianghu (`/puppet-jianghu/assets/music/kuangren.mp3`)
+- **紅雲居 / Red Cloud Hall**: "紅雲居" by PixelLab music generator, from a scene description written for the game from *掌中江湖・雙界戲緣 Puppet Jianghu (score made with PixelLab)*, made for this game with PixelLab - https://github.com/ywchen0711/puppet-jianghu (`/puppet-jianghu/assets/music/tianyu.mp3`)
+- **陰界幽谷 / Valley of the Underworld**: "陰界幽谷" by PixelLab music generator, from a scene description written for the game from *掌中江湖・雙界戲緣 Puppet Jianghu (score made with PixelLab)*, made for this game with PixelLab - https://github.com/ywchen0711/puppet-jianghu (`/puppet-jianghu/assets/music/yinjie.mp3`)
+- **魔域 / The Demon Realm**: "魔域" by PixelLab music generator, from a scene description written for the game from *掌中江湖・雙界戲緣 Puppet Jianghu (score made with PixelLab)*, made for this game with PixelLab - https://github.com/ywchen0711/puppet-jianghu (`/puppet-jianghu/assets/music/moyu.mp3`)
+- **北武林 / The Northern Wulin**: "北武林" by PixelLab music generator, from a scene description written for the game from *掌中江湖・雙界戲緣 Puppet Jianghu (score made with PixelLab)*, made for this game with PixelLab - https://github.com/ywchen0711/puppet-jianghu (`/puppet-jianghu/assets/music/beiwulin.mp3`)
+- **時空長城 / The Wall Outside Time**: "時空長城" by PixelLab music generator, from a scene description written for the game from *掌中江湖・雙界戲緣 Puppet Jianghu (score made with PixelLab)*, made for this game with PixelLab - https://github.com/ywchen0711/puppet-jianghu (`/puppet-jianghu/assets/music/changcheng.mp3`)
+- **雙界行 / Across the Twin Stages**: "雙界行" by PixelLab music generator, from a scene description written for the game from *掌中江湖・雙界戲緣 Puppet Jianghu (score made with PixelLab)*, made for this game with PixelLab - https://github.com/ywchen0711/puppet-jianghu (`/puppet-jianghu/assets/music/world.mp3`)
+- **交鋒 / Crossing Blades**: "交鋒" by PixelLab music generator, from a scene description written for the game from *掌中江湖・雙界戲緣 Puppet Jianghu (score made with PixelLab)*, made for this game with PixelLab - https://github.com/ywchen0711/puppet-jianghu (`/puppet-jianghu/assets/music/battle.mp3`)
+- **強敵 / A Worthy Foe**: "強敵" by PixelLab music generator, from a scene description written for the game from *掌中江湖・雙界戲緣 Puppet Jianghu (score made with PixelLab)*, made for this game with PixelLab - https://github.com/ywchen0711/puppet-jianghu (`/puppet-jianghu/assets/music/boss.mp3`)
+- **斷弦 / The Cut Strings**: "斷弦" by PixelLab music generator, from a scene description written for the game from *掌中江湖・雙界戲緣 Puppet Jianghu (score made with PixelLab)*, made for this game with PixelLab - https://github.com/ywchen0711/puppet-jianghu (`/puppet-jianghu/assets/music/final.mp3`)
+- **曲終人未散 / The Song Ends, the Friends Remain**: "曲終人未散" by PixelLab music generator, from a scene description written for the game from *掌中江湖・雙界戲緣 Puppet Jianghu (score made with PixelLab)*, made for this game with PixelLab - https://github.com/ywchen0711/puppet-jianghu (`/puppet-jianghu/assets/music/ending.mp3`)
+
 ## longmen-tactics / longmen-tactics
 
 Play: https://ywchen0711.github.io/longmen-tactics/
