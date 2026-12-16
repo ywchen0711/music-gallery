@@ -1,0 +1,653 @@
+{
+ "folder": "pixellab/tianyu-battles",
+ "repo": "tianyu-battles",
+ "lobbyId": "tianyubattles",
+ "kind": "file",
+ "creditNote": "Score made for the 天宇名戰錄 films with PixelLab, one piece per film (four for the special, several for each re-enactment, following the clip's sections). Generated in each scene's mood; no music from the show is copied. Characters: 天宇布袋戲 (黃文耀), unofficial fan work.",
+ "tracks": [
+  {
+   "key": "story",
+   "scene": "event",
+   "mood": "calm",
+   "where": {
+    "zh": "各篇開場與旁白",
+    "en": "Narration in every film"
+   },
+   "name": {
+    "zh": "說書",
+    "en": "The Storyteller"
+   },
+   "file": "assets/audio/story.mp3",
+   "alt": [],
+   "orig": {
+    "title": "說書",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "battle",
+   "scene": "battle",
+   "mood": "epic",
+   "where": {
+    "zh": "第一篇・武魁峰三尊約戰",
+    "en": "Film 1: Three Masters at 武魁峰"
+   },
+   "name": {
+    "zh": "武魁峰三尊約戰",
+    "en": "Three Masters at Wukui Peak"
+   },
+   "file": "assets/audio/battle.mp3",
+   "alt": [],
+   "orig": {
+    "title": "武魁峰三尊約戰",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "ep02",
+   "scene": "battle",
+   "mood": "tense",
+   "where": {
+    "zh": "第二篇・后妃之戰",
+    "en": "Film 2: The Consorts' Battle"
+   },
+   "name": {
+    "zh": "后妃之戰",
+    "en": "The Consorts' Battle"
+   },
+   "file": "assets/audio/ep02.mp3",
+   "alt": [],
+   "orig": {
+    "title": "后妃之戰",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "ep03",
+   "scene": "battle",
+   "mood": "heroic",
+   "where": {
+    "zh": "第三篇・一條龍尋仇八大名人",
+    "en": "Film 3: 一條龍 hunts the Eight Famous"
+   },
+   "name": {
+    "zh": "一條龍尋仇",
+    "en": "The Dragon's Revenge"
+   },
+   "file": "assets/audio/ep03.mp3",
+   "alt": [],
+   "orig": {
+    "title": "一條龍尋仇",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "ep04",
+   "scene": "battle",
+   "mood": "epic",
+   "where": {
+    "zh": "第四篇・天鎖爭奪戰",
+    "en": "Film 4: The Fight for 天鎖"
+   },
+   "name": {
+    "zh": "天鎖爭奪戰",
+    "en": "The Fight for the Heaven Lock"
+   },
+   "file": "assets/audio/ep04.mp3",
+   "alt": [],
+   "orig": {
+    "title": "天鎖爭奪戰",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "ep05",
+   "scene": "battle",
+   "mood": "mysterious",
+   "where": {
+    "zh": "第五篇・預言頂之爭",
+    "en": "Film 5: The Prophecy Summit"
+   },
+   "name": {
+    "zh": "預言頂之爭",
+    "en": "Prophecy Summit"
+   },
+   "file": "assets/audio/ep05.mp3",
+   "alt": [],
+   "orig": {
+    "title": "預言頂之爭",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "ep06",
+   "scene": "battle",
+   "mood": "heroic",
+   "where": {
+    "zh": "第六篇・悟刀生對五方君",
+    "en": "Film 6: 悟刀生 against the Five Lords"
+   },
+   "name": {
+    "zh": "悟刀生對五方君",
+    "en": "The Blade Sage and the Five Lords"
+   },
+   "file": "assets/audio/ep06.mp3",
+   "alt": [],
+   "orig": {
+    "title": "悟刀生對五方君",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "ep07",
+   "scene": "battle",
+   "mood": "dark",
+   "where": {
+    "zh": "第七篇・無常道圍殺",
+    "en": "Film 7: Ambush on 無常道"
+   },
+   "name": {
+    "zh": "無常道圍殺",
+    "en": "Ambush on the Road of Impermanence"
+   },
+   "file": "assets/audio/ep07.mp3",
+   "alt": [],
+   "orig": {
+    "title": "無常道圍殺",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "ep08",
+   "scene": "boss",
+   "mood": "sad",
+   "where": {
+    "zh": "第八篇・天宇麟池扶靈戰",
+    "en": "Film 8: The Funeral Battle at 麟池"
+   },
+   "name": {
+    "zh": "麟池扶靈戰",
+    "en": "The Funeral Battle at Qilin Pool"
+   },
+   "file": "assets/audio/ep08.mp3",
+   "alt": [],
+   "orig": {
+    "title": "麟池扶靈戰",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "ep09",
+   "scene": "boss",
+   "mood": "epic",
+   "where": {
+    "zh": "第九篇・三聖戰愛三千",
+    "en": "Film 9: The Three Saints against 愛三千"
+   },
+   "name": {
+    "zh": "三聖戰愛三千",
+    "en": "Three Saints"
+   },
+   "file": "assets/audio/ep09.mp3",
+   "alt": [],
+   "orig": {
+    "title": "三聖戰愛三千",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "ep10",
+   "scene": "boss",
+   "mood": "dark",
+   "where": {
+    "zh": "第十篇・屠龍日",
+    "en": "Film 10: Dragon-Slaying Day"
+   },
+   "name": {
+    "zh": "屠龍日",
+    "en": "Dragon-Slaying Day"
+   },
+   "file": "assets/audio/ep10.mp3",
+   "alt": [],
+   "orig": {
+    "title": "屠龍日",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "ep11",
+   "scene": "boss",
+   "mood": "epic",
+   "where": {
+    "zh": "第十一篇・西嶽之戰",
+    "en": "Film 11: The Battle of 西嶽"
+   },
+   "name": {
+    "zh": "西嶽之戰",
+    "en": "The Battle of the Western Peak"
+   },
+   "file": "assets/audio/ep11.mp3",
+   "alt": [],
+   "orig": {
+    "title": "西嶽之戰",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "ep12",
+   "scene": "boss",
+   "mood": "dark",
+   "where": {
+    "zh": "第十二篇・聖影戰魔空",
+    "en": "Film 12: 聖影 against 魔空"
+   },
+   "name": {
+    "zh": "聖影戰魔空",
+    "en": "Holy Shadow against Mokong"
+   },
+   "file": "assets/audio/ep12.mp3",
+   "alt": [],
+   "orig": {
+    "title": "聖影戰魔空",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "ep13",
+   "scene": "boss",
+   "mood": "epic",
+   "where": {
+    "zh": "第十三篇・山川之父破盒戰真佛",
+    "en": "Film 13: 山川之父 against 真佛"
+   },
+   "name": {
+    "zh": "破盒戰真佛",
+    "en": "Breaking the Box"
+   },
+   "file": "assets/audio/ep13.mp3",
+   "alt": [],
+   "orig": {
+    "title": "破盒戰真佛",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "lh1",
+   "scene": "event",
+   "mood": "mysterious",
+   "where": {
+    "zh": "特別篇・天宇時空大決戰（起）",
+    "en": "Special: the Great Battle, part 1"
+   },
+   "name": {
+    "zh": "時空大決戰・起",
+    "en": "The Great Battle I: Rising"
+   },
+   "file": "assets/audio/lh1.mp3",
+   "alt": [],
+   "orig": {
+    "title": "時空大決戰・起",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "lh2",
+   "scene": "boss",
+   "mood": "tense",
+   "where": {
+    "zh": "特別篇・天宇時空大決戰（承）",
+    "en": "Special: the Great Battle, part 2"
+   },
+   "name": {
+    "zh": "時空大決戰・承",
+    "en": "The Great Battle II: Clash"
+   },
+   "file": "assets/audio/lh2.mp3",
+   "alt": [],
+   "orig": {
+    "title": "時空大決戰・承",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "lh3",
+   "scene": "boss",
+   "mood": "epic",
+   "where": {
+    "zh": "特別篇・天宇時空大決戰（轉）",
+    "en": "Special: the Great Battle, part 3"
+   },
+   "name": {
+    "zh": "時空大決戰・轉",
+    "en": "The Great Battle III: Turn"
+   },
+   "file": "assets/audio/lh3.mp3",
+   "alt": [],
+   "orig": {
+    "title": "時空大決戰・轉",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "lh4",
+   "scene": "ending",
+   "mood": "heroic",
+   "where": {
+    "zh": "特別篇・天宇時空大決戰（合）",
+    "en": "Special: the Great Battle, part 4"
+   },
+   "name": {
+    "zh": "時空大決戰・合",
+    "en": "The Great Battle IV: Resolution"
+   },
+   "file": "assets/audio/lh4.mp3",
+   "alt": [],
+   "orig": {
+    "title": "時空大決戰・合",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "ex1",
+   "scene": "event",
+   "mood": "mysterious",
+   "where": {
+    "zh": "重現篇・論皇終章 0:00–1:12",
+    "en": "Finale of 論皇, 0:00–1:12"
+   },
+   "name": {
+    "zh": "智慧之門",
+    "en": "The Gate of Wisdom"
+   },
+   "file": "assets/audio/ex1.mp3",
+   "alt": [],
+   "orig": {
+    "title": "智慧之門",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "ex2",
+   "scene": "event",
+   "mood": "tense",
+   "where": {
+    "zh": "重現篇・論皇終章 1:12–2:17",
+    "en": "Finale of 論皇, 1:12–2:17"
+   },
+   "name": {
+    "zh": "紅雲與真佛",
+    "en": "Red Cloud and the True Buddha"
+   },
+   "file": "assets/audio/ex2.mp3",
+   "alt": [],
+   "orig": {
+    "title": "紅雲與真佛",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "ex3",
+   "scene": "boss",
+   "mood": "epic",
+   "where": {
+    "zh": "重現篇・論皇終章 2:17–3:12",
+    "en": "Finale of 論皇, 2:17–3:12"
+   },
+   "name": {
+    "zh": "龍族遇伏・天皇現身",
+    "en": "Ambush, and the Emperor Appears"
+   },
+   "file": "assets/audio/ex3.mp3",
+   "alt": [],
+   "orig": {
+    "title": "龍族遇伏・天皇現身",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "ex4",
+   "scene": "ending",
+   "mood": "dark",
+   "where": {
+    "zh": "重現篇・論皇終章 3:12–4:35",
+    "en": "Finale of 論皇, 3:12–4:35"
+   },
+   "name": {
+    "zh": "下集預告《天宇魔空》",
+    "en": "Next Time: Tianyu Mokong"
+   },
+   "file": "assets/audio/ex4.mp3",
+   "alt": [],
+   "orig": {
+    "title": "下集預告《天宇魔空》",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "tm",
+   "scene": "boss",
+   "mood": "mysterious",
+   "where": {
+    "zh": "番外・天皇對魔空・幻影論戰",
+    "en": "Extra: the Emperor against 魔空"
+   },
+   "name": {
+    "zh": "幻影論戰",
+    "en": "The Phantom Debate"
+   },
+   "file": "assets/audio/tm.mp3",
+   "alt": [],
+   "orig": {
+    "title": "幻影論戰",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "hp1",
+   "scene": "event",
+   "mood": "dark",
+   "where": {
+    "zh": "重現篇・海派浪子 0:00–2:04",
+    "en": "海派浪子, 0:00–2:04"
+   },
+   "name": {
+    "zh": "墓地夜會",
+    "en": "Night Meeting at the Graves"
+   },
+   "file": "assets/audio/hp1.mp3",
+   "alt": [],
+   "orig": {
+    "title": "墓地夜會",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "hp2",
+   "scene": "battle",
+   "mood": "heroic",
+   "where": {
+    "zh": "重現篇・海派浪子 2:04–4:47",
+    "en": "海派浪子, 2:04–4:47"
+   },
+   "name": {
+    "zh": "笑盡天下",
+    "en": "Laughing at the World"
+   },
+   "file": "assets/audio/hp2.mp3",
+   "alt": [],
+   "orig": {
+    "title": "笑盡天下",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "hp3",
+   "scene": "ending",
+   "mood": "heroic",
+   "where": {
+    "zh": "重現篇・海派浪子 4:41–5:00",
+    "en": "海派浪子, 4:41–5:00"
+   },
+   "name": {
+    "zh": "旗現笑盡天下",
+    "en": "The Banner Rises"
+   },
+   "file": "assets/audio/hp3.mp3",
+   "alt": [],
+   "orig": {
+    "title": "旗現笑盡天下",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "df1",
+   "scene": "event",
+   "mood": "sad",
+   "where": {
+    "zh": "重現篇・東方孤行 0:00–0:53",
+    "en": "東方孤行, 0:00–0:53"
+   },
+   "name": {
+    "zh": "霜露孤影",
+    "en": "Frost and a Lone Shadow"
+   },
+   "file": "assets/audio/df1.mp3",
+   "alt": [],
+   "orig": {
+    "title": "霜露孤影",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  },
+  {
+   "key": "df2",
+   "scene": "battle",
+   "mood": "heroic",
+   "where": {
+    "zh": "重現篇・東方孤行 0:52–1:30",
+    "en": "東方孤行, 0:52–1:30"
+   },
+   "name": {
+    "zh": "日出孤行",
+    "en": "Walking Alone at Sunrise"
+   },
+   "file": "assets/audio/df2.mp3",
+   "alt": [],
+   "orig": {
+    "title": "日出孤行",
+    "artist": "PixelLab music generator, from a scene description written for the film",
+    "pack": "天宇名戰錄 Tianyu Battles (score made with PixelLab)",
+    "license": "made for this project with PixelLab",
+    "url": "https://github.com/ywchen0711/tianyu-battles"
+   },
+   "loop": false
+  }
+ ]
+}
